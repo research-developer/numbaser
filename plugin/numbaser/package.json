@@ -1,0 +1,115 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "numbaser",
+  "title": "Numbaser",
+  "description": "Convert numbers between integer and irrational bases (π, e, φ, √2, …) with auxiliary variants.",
+  "icon": "command-icon.png",
+  "author": "preston_temple",
+  "license": "MIT",
+  "categories": [
+    "Developer Tools",
+    "Productivity"
+  ],
+  "commands": [
+    {
+      "name": "convert-base",
+      "title": "Convert Base",
+      "description": "Convert a number between bases with live preview and variants",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "value",
+          "type": "text",
+          "required": true,
+          "placeholder": "Value (e.g. 5 or 5*12)"
+        },
+        {
+          "name": "fromBase",
+          "type": "dropdown",
+          "required": false,
+          "placeholder": "From",
+          "default": "__last__",
+          "data": [
+            { "title": "Last Used", "value": "__last__" },
+            { "title": "Binary (2)", "value": "bin" },
+            { "title": "Ternary (3)", "value": "ter" },
+            { "title": "Quaternary (4)", "value": "qua" },
+            { "title": "Quinary (5)", "value": "qui" },
+            { "title": "Senary (6)", "value": "sen" },
+            { "title": "Septenary (7)", "value": "sep" },
+            { "title": "Octal (8)", "value": "oct" },
+            { "title": "Nonary (9)", "value": "non" },
+            { "title": "Decimal (10)", "value": "dec" },
+            { "title": "Undecimal (11)", "value": "und" },
+            { "title": "Dozenal (12)", "value": "doz" },
+            { "title": "Tridecimal (13)", "value": "tri" },
+            { "title": "Hexadecimal (16)", "value": "hex" },
+            { "title": "Vigesimal (20)", "value": "vig" },
+            { "title": "Base 36", "value": "b36" },
+            { "title": "Sexagesimal (60)", "value": "sex" },
+            { "title": "Golden ratio (φ)", "value": "phi" },
+            { "title": "Euler (e)", "value": "eul" },
+            { "title": "Pi (π)", "value": "pi" },
+            { "title": "Tau (τ)", "value": "tau" },
+            { "title": "√2", "value": "sr2" },
+            { "title": "√3", "value": "sr3" }
+          ]
+        },
+        {
+          "name": "toBase",
+          "type": "dropdown",
+          "required": false,
+          "placeholder": "To",
+          "default": "__last__",
+          "data": [
+            { "title": "Last Used", "value": "__last__" },
+            { "title": "Binary (2)", "value": "bin" },
+            { "title": "Ternary (3)", "value": "ter" },
+            { "title": "Quaternary (4)", "value": "qua" },
+            { "title": "Quinary (5)", "value": "qui" },
+            { "title": "Senary (6)", "value": "sen" },
+            { "title": "Septenary (7)", "value": "sep" },
+            { "title": "Octal (8)", "value": "oct" },
+            { "title": "Nonary (9)", "value": "non" },
+            { "title": "Decimal (10)", "value": "dec" },
+            { "title": "Undecimal (11)", "value": "und" },
+            { "title": "Dozenal (12)", "value": "doz" },
+            { "title": "Tridecimal (13)", "value": "tri" },
+            { "title": "Hexadecimal (16)", "value": "hex" },
+            { "title": "Vigesimal (20)", "value": "vig" },
+            { "title": "Base 36", "value": "b36" },
+            { "title": "Sexagesimal (60)", "value": "sex" },
+            { "title": "Golden ratio (φ)", "value": "phi" },
+            { "title": "Euler (e)", "value": "eul" },
+            { "title": "Pi (π)", "value": "pi" },
+            { "title": "Tau (τ)", "value": "tau" },
+            { "title": "√2", "value": "sr2" },
+            { "title": "√3", "value": "sr3" }
+          ]
+        }
+      ]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.79.0",
+    "@raycast/utils": "^2.2.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.1.1",
+    "@types/node": "22.13.10",
+    "@types/react": "19.0.10",
+    "eslint": "^9.22.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "ray publish"
+  },
+  "platforms": [
+    "macOS"
+  ]
+}
